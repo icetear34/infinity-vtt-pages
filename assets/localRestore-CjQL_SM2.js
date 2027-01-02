@@ -1,1 +1,0 @@
-import{p as m}from"./save-BLumgRVz.js";import{bc as p}from"./index-DzrrJypQ.js";import"./validation-Cj6oQtX_.js";import"./react-runtime-AURc5LQA.js";import"./canvas-DZhYlLgW.js";function f(t,r){const o=t.getItem(r);if(!o)throw Error(r===p?"沒有本機草稿":"尚無本機存檔");return m(o)}export{f as restoreLocalBoard};
